@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "com.rhodes.wisadel",
+    "restype": "quick_app",
+    "name": "维维美冒险",
+    "description": "《维维美冒险》 —— 明日方舟同人2D跑酷！操控Q版维什戴尔冲破施工禁区，闪避源石虫与路障，一路捡拾源石、合成玉，刷新你的最远奔跑纪录！内置道具商店可选购各类闯关增益道具，搭配每日任务奖励与多张风格各异的地图，跑酷挑战持续上新，越玩越有目标感！\n付费应用\n售价3.5",
+    "preview": [
+      "media/1000052874.png",
+      "media/1000052875.png",
+      "media/1000052876.png"
+    ],
+    "icon": "media/1000052918.webp",
+    "cover": "media/1000052925.jpg",
+    "author": [
+      {
+        "name": "QingRan",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "同步器下载密码2026",
+      "url": "https://wwbmr.lanzouw.com/inD054ik60fe",
+      "icon": "link"
+    },
+    {
+      "title": "爱发电购买地址",
+      "url": "https://afdian.com/item/9d64f176f07511f1bc4a52540083324c",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/wisadel-band-app-1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
